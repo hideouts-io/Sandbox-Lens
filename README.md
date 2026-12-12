@@ -26,6 +26,24 @@
 
 ![Sandbox Lens showing an exact macOS 27.0 comparison](docs/images/overview.png)
 
+## Contents
+
+- [What Sandbox Lens does](#what-sandbox-lens-does)
+- [Start here](#start-here)
+- [Screenshots](#screenshots)
+- [Install a release](#install-a-release)
+- [Understand the results](#understand-the-results)
+- [Supported inputs and analysis boundary](#supported-inputs-and-analysis-boundary)
+- [Privacy and safety](#privacy-and-safety)
+- [Build from source](#build-from-source)
+- [Baseline research and reproduction](#baseline-research-and-reproduction)
+- [Project structure](#project-structure)
+- [Known limitations](#known-limitations)
+- [Troubleshooting](#troubleshooting)
+- [Contributing and security](#contributing-and-security)
+- [License](#license)
+- [Acknowledgments](#acknowledgments)
+
 ## What Sandbox Lens does
 
 Sandbox Lens inventories readable `.sb` files and compares their paths and SHA-256 hashes with a selected macOS reference. It separates exact matches, changed files, expected-but-missing files, and additional files so that ordinary OS-version drift is not presented as malware.
